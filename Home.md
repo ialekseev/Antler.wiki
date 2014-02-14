@@ -1,1 +1,1 @@
-Welcome to the Antler wiki!
+[Configuration](https://github.com/SmartElk/Antler/wiki/Configuration)
