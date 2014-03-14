@@ -16,3 +16,8 @@ var antlerConfigurator = new AntlerConfigurator();
 antlerConfigurator.UseWindsorContainer().UseStorage(EntityFrameworkStorage.Use.WithConnectionString("Data Source=.\\SQLEXPRESS;Initial Catalog=Antler;Integrated Security=True").WithLazyLoading().WithDatabaseInitializer(new DropCreateDatabaseIfModelChanges<DataContext>()).WithMappings(Assembly.Load("Blog.Mappings.EF")));
 </pre>
 
+**NHibernate + Sqlite database + StructureMap container**
+<pre>
+configurator = new AntlerConfigurator();                
+configurator.UseStructureMapContainer().UseStorage(NHibernateStorage.Use.WithDatabaseConfiguration(SQLiteConfiguration.Standard.InMemory()).WithMappings(From.AssemblyWithType<CountryMap>().First()));
+</pre>
