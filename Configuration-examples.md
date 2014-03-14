@@ -18,6 +18,12 @@ antlerConfigurator.UseWindsorContainer().UseStorage(EntityFrameworkStorage.Use.W
 
 **NHibernate + Sqlite database + StructureMap container**
 <pre>
-configurator = new AntlerConfigurator();                
+var configurator = new AntlerConfigurator();                
 configurator.UseStructureMapContainer().UseStorage(NHibernateStorage.Use.WithDatabaseConfiguration(SQLiteConfiguration.Standard.InMemory()).WithMappings(From.AssemblyWithType<CountryMap>().First()));
+</pre>
+
+**EntityFramework + Sql Compact database + Windsor container**
+<pre>
+var configurator = new AntlerConfigurator();
+configurator.UseWindsorContainer().UseStorage(EntityFrameworkPlusSqlCe.Use.WithConnectionString("Data Source=TestDB.sdf").WithMappings(assemblyWithMappings));
 </pre>
