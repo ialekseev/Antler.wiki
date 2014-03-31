@@ -28,4 +28,4 @@ To use Built-in adapter for Antler Framework you need to use _UseBuiltInContaine
 var antlerConfigurator = new AntlerConfigurator();
 antlerConfigurator.UseBuiltInContainer();
 </pre>
-Currently Built-in container is suited only for simple use cases . For example, when you just what to use some ORM and don't what to work with container directly.
+Currently Built-in container is suited only for simple use cases. For example, when you just want to use some ORM and don't want to work with container directly.
