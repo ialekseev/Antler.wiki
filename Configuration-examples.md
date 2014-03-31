@@ -1,4 +1,4 @@
-Antler framework is very easy to configure. You could do this in your applications's global bootstrapper. 
+Antler framework is very easy to configure. You could do this in your application's global bootstrapper. 
 For example, in ASP.NET application you could do this in Global.asax's Application_Start event.
 
 **NHibernate + Sql Server database + Windsor container:**
