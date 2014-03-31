@@ -14,5 +14,5 @@ antlerConfigurator.UseWindsorContainer();
 To use StructureMap adapter for Antler Framework you need to install package Antler.StructureMap from NuGet and use UseStructureMapContainer() command:
 <pre>
 var antlerConfigurator = new AntlerConfigurator();
-antlerConfigurator.UseWindsorContainer();
+antlerConfigurator.UseStructureMapContainer();
 </pre>
