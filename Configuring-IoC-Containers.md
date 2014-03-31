@@ -10,3 +10,9 @@ To use Castle Windsor adapter for Antler Framework you need to install package A
 var antlerConfigurator = new AntlerConfigurator();
 antlerConfigurator.UseWindsorContainer();
 </pre>
+
+To use StructureMap adapter for Antler Framework you need to install package Antler.StructureMap from NuGet and use UseStructureMapContainer() command:
+<pre>
+var antlerConfigurator = new AntlerConfigurator();
+antlerConfigurator.UseWindsorContainer();
+</pre>
