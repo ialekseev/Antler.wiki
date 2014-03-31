@@ -1,9 +1,11 @@
-To work with Antler framework you need to configure it to use some adapter for IoC container. 
+Antler framework has built-in abstraction over IoC container. And it's very easy for you to switch between different IoC containers. 
 
-Currently we have the following adapters:
+Currently we have the following adapters(and have plans to add more in the near future):
 * Castle Windsor
 * StructureMap
 * Antler's Built-in container
+
+***
 
 To use Castle Windsor adapter for Antler Framework you need to install package Antler.Windsor from NuGet and use UseWindsorContainer() command:
 <pre>
@@ -11,8 +13,19 @@ var antlerConfigurator = new AntlerConfigurator();
 antlerConfigurator.UseWindsorContainer();
 </pre>
 
+***
+
 To use StructureMap adapter for Antler Framework you need to install package Antler.StructureMap from NuGet and use UseStructureMapContainer() command:
 <pre>
 var antlerConfigurator = new AntlerConfigurator();
 antlerConfigurator.UseStructureMapContainer();
 </pre>
+
+***
+
+To use Built-in adapter for Antler Framework you need to use UseBuiltInContainer() command:
+<pre>
+var antlerConfigurator = new AntlerConfigurator();
+antlerConfigurator.UseBuiltInContainer();
+</pre>
+Currently Built-in container is suited only for simple use cases . For example, when you just what to use some storage and don't what to work with container directly.
