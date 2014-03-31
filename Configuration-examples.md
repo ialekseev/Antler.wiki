@@ -16,14 +16,14 @@ var antlerConfigurator = new AntlerConfigurator();
 antlerConfigurator.UseWindsorContainer().UseStorage(EntityFrameworkStorage.Use.WithConnectionString("Data Source=.\\SQLEXPRESS;Initial Catalog=Antler;Integrated Security=True").WithLazyLoading().WithDatabaseInitializer(new DropCreateDatabaseIfModelChanges<DataContext>()).WithMappings(Assembly.Load("Blog.Mappings.EF")));
 </pre>
 
-**NHibernate + Sqlite database + StructureMap container**
+**NHibernate + Sqlite database + Built-in container**
 <pre>
 var configurator = new AntlerConfigurator();                
-configurator.UseStructureMapContainer().UseStorage(NHibernateStorage.Use.WithDatabaseConfiguration(SQLiteConfiguration.Standard.InMemory()).WithMappings(From.AssemblyWithType<CountryMap>().First()));
+configurator.UseBuiltInContainer().UseStorage(NHibernateStorage.Use.WithDatabaseConfiguration(SQLiteConfiguration.Standard.InMemory()).WithMappings(From.AssemblyWithType<CountryMap>().First()));
 </pre>
 
-**EntityFramework + Sql Compact database + Windsor container**
+**EntityFramework + Sql Compact database + Built-in container**
 <pre>
 var configurator = new AntlerConfigurator();
-configurator.UseWindsorContainer().UseStorage(EntityFrameworkPlusSqlCe.Use.WithConnectionString("Data Source=TestDB.sdf").WithMappings(assemblyWithMappings));
+configurator.UseBuiltInContainer().UseStorage(EntityFrameworkPlusSqlCe.Use.WithConnectionString("Data Source=TestDB.sdf").WithMappings(assemblyWithMappings));
 </pre>
