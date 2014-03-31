@@ -13,13 +13,13 @@ antlerConfigurator.UseStructureMapContainer().UseStorage(NHibernateStorage.Use.W
 **EntityFramework + Sql Server database + Windsor container**
 <pre>
 var antlerConfigurator = new AntlerConfigurator();
-antlerConfigurator.UseWindsorContainer().UseStorage(EntityFrameworkStorage.Use.WithConnectionString("Data Source=.\\SQLEXPRESS;Initial Catalog=Antler;Integrated Security=True").WithLazyLoading().WithDatabaseInitializer(new DropCreateDatabaseIfModelChanges<DataContext>()).WithMappings(Assembly.Load("Blog.Mappings.EF")));
+antlerConfigurator.UseWindsorContainer().UseStorage(EntityFrameworkStorage.Use.WithConnectionString("Data Source=.\\SQLEXPRESS;Initial Catalog=Antler;Integrated Security=True").WithLazyLoading().WithDatabaseInitializer(new DropCreateDatabaseIfModelChanges&lt;DataContext&gt;()).WithMappings(Assembly.Load("Blog.Mappings.EF")));
 </pre>
 
 **NHibernate + Sqlite database + Built-in container**
 <pre>
 var configurator = new AntlerConfigurator();                
-configurator.UseBuiltInContainer().UseStorage(NHibernateStorage.Use.WithDatabaseConfiguration(SQLiteConfiguration.Standard.InMemory()).WithMappings(From.AssemblyWithType<CountryMap>().First()));
+configurator.UseBuiltInContainer().UseStorage(NHibernateStorage.Use.WithDatabaseConfiguration(SQLiteConfiguration.Standard.InMemory()).WithMappings(From.AssemblyWithType&lt;CountryMap&gt;().First()));
 </pre>
 
 **EntityFramework + Sql Compact database + Built-in container**
