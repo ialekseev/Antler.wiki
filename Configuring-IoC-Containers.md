@@ -1,6 +1,6 @@
 Antler framework has built-in abstraction over IoC container. And it's very easy for you to switch between different IoC containers. 
 
-Currently we have the following adapters(and have plans to add more in the near future):
+Currently we have the following adapters for IoC containers(and have plans to add more in the near future):
 * Castle Windsor
 * StructureMap
 * Antler's Built-in container
