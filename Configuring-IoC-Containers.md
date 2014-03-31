@@ -7,7 +7,7 @@ Currently we have the following adapters for IoC containers(and have plans to ad
 
 ***
 
-To use Castle Windsor adapter for Antler Framework you need to install package Antler.Windsor from NuGet and use UseWindsorContainer() command:
+To use Castle Windsor adapter for Antler Framework you need to install _Antler.Windsor_ package from _NuGet_ and use _UseWindsorContainer()_ command:
 <pre>
 var antlerConfigurator = new AntlerConfigurator();
 antlerConfigurator.UseWindsorContainer();
@@ -15,7 +15,7 @@ antlerConfigurator.UseWindsorContainer();
 
 ***
 
-To use StructureMap adapter for Antler Framework you need to install package Antler.StructureMap from NuGet and use UseStructureMapContainer() command:
+To use StructureMap adapter for Antler Framework you need to install _Antler.StructureMap_ package from _NuGet_ and use _UseStructureMapContainer()_ command:
 <pre>
 var antlerConfigurator = new AntlerConfigurator();
 antlerConfigurator.UseStructureMapContainer();
@@ -23,7 +23,7 @@ antlerConfigurator.UseStructureMapContainer();
 
 ***
 
-To use Built-in adapter for Antler Framework you need to use UseBuiltInContainer() command:
+To use Built-in adapter for Antler Framework you need to use _UseBuiltInContainer()_ command:
 <pre>
 var antlerConfigurator = new AntlerConfigurator();
 antlerConfigurator.UseBuiltInContainer();
