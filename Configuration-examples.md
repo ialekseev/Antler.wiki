@@ -4,13 +4,13 @@ For example, in ASP.NET application you could do this in Global.asax's Applicati
 **NHibernate + Sql Server database + Windsor container:**
 <pre>
 var antlerConfigurator = new AntlerConfigurator();
-antlerConfigurator.UseWindsorContainer().UseStorage(NHibernateStorage.Use.WithDatabaseConfiguration(MsSqlConfiguration.MsSql2008.ConnectionString("Data Source=.\\SQLEXPRESS;Initial Catalog=Antler;Integrated Security=True")).WithMappings(Assembly.Load("Blog.Mappings.EF")));
+antlerConfigurator.UseWindsorContainer().UseStorage(NHibernateStorage.Use.WithDatabaseConfiguration(MsSqlConfiguration.MsSql2008.ConnectionString("Data Source=.\\SQLEXPRESS;Initial Catalog=Antler;Integrated Security=True")).WithMappings(Assembly.Load("Blog.Mappings.NH")));
 </pre>
 
 **NHibernate + Oracle database + StructureMap container**
 <pre>
 var antlerConfigurator = new AntlerConfigurator();
-antlerConfigurator.UseStructureMapContainer().UseStorage(NHibernateStorage.Use.WithDatabaseConfiguration(OracleDataClientConfiguration.Oracle10.ConnectionString("Oracle Connection string").DefaultSchema("Oracle Database schema")).WithMappings("Blog.Mappings.EF"));
+antlerConfigurator.UseStructureMapContainer().UseStorage(NHibernateStorage.Use.WithDatabaseConfiguration(OracleDataClientConfiguration.Oracle10.ConnectionString("Oracle Connection string").DefaultSchema("Oracle Database schema")).WithMappings("Blog.Mappings.NH"));
 </pre>
 
 **EntityFramework + Sql Server database + Windsor container**
