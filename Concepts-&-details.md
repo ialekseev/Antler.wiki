@@ -11,3 +11,5 @@ UnitOfWork.Do(uow =>
                         var result = internalSession.QueryOver<Team>().Where(t => t.Name == "Awesome").List();                        
                     });
 </pre>
+
+**Abstraction over ORM**
