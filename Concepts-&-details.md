@@ -12,6 +12,6 @@ UnitOfWork.Do(uow =>
                     });
 </pre>
 
-**Abstraction over ORM**
+Core idea is to have unified syntax to work with any ORM. This is accomplished through implementation of UnitOfWork, Generic Repository etc. patterns in fully decoupled style.
 
-todo
+Unified syntax provides an ability to switch between different ORMs without any pain: you just need to update one configuration line in application’s bootstrapper and update mappings for your entities. Even if you are not planning to switch ORMs in future, this ORM-agnostic architecture makes your code cleaner.
