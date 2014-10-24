@@ -25,7 +25,7 @@ configurator.UseStructureMapContainer();
 
 To use Built-in adapter for Antler Framework you need to use _UseBuiltInContainer()_ command:
 <pre>
-var antlerConfigurator = new AntlerConfigurator();
-antlerConfigurator.UseBuiltInContainer();
+var configurator = new AntlerConfigurator();
+configurator.UseBuiltInContainer();
 </pre>
 Currently Built-in container is suited only for simple use cases. For example, when you just want to use some ORM and don't want to work with container directly.
