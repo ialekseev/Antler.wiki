@@ -2,6 +2,6 @@
 
 [Configuration examples](https://github.com/SmartElk/Antler/wiki/Configuration-examples)
 
-[Concepts & Details](https://github.com/SmartElk/Antler/wiki/Concepts-&-details)
+[Concepts](https://github.com/SmartElk/Antler/wiki/Concepts)
 
 [IoC Containers](https://github.com/SmartElk/Antler/wiki/IoC-Containers)
