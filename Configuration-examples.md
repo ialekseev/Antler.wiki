@@ -12,7 +12,7 @@ configurator.UseWindsorContainer().UseStorage(NHibernateStorage.Use.WithDatabase
 <pre>
 var configurator = new AntlerConfigurator();
 
-configurator.UseStructureMapContainer().UseStorage(NHibernateStorage.Use.WithDatabaseConfiguration(OracleDataClientConfiguration.Oracle10.ConnectionString("Oracle-connection-string-here").DefaultSchema("Oracle DbSchema here")).WithMappings("Blog.Mappings.NH"));
+configurator.UseStructureMapContainer().UseStorage(NHibernateStorage.Use.WithDatabaseConfiguration(OracleDataClientConfiguration.Oracle10.ConnectionString("Oracle-connection-string-here").DefaultSchema("Oracle-DbSchema-here")).WithMappings("Blog.Mappings.NH"));
 </pre>
 
 **EntityFramework + Sql Server database + Windsor container**
