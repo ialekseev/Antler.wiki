@@ -1,13 +1,13 @@
 **Abstraction over ORM**
 
-Core idea is to have unified syntax to work with any ORM. This is accomplished through implementation of UnitOfWork, Generic Repository etc. patterns in fully decoupled style.
+The core idea is to have unified syntax to work with any ORM/storage. It's accomplished through the implementation of UnitOfWork, Generic Repository etc. patterns in a fully decoupled style.
 
-Unified syntax provides an ability to switch between different ORMs without any pain: you just need to update one configuration line in application’s bootstrapper and update mappings for your entities. Even if you are not planning to switch ORMs in future, this ORM-agnostic architecture makes your code cleaner.
+The unified syntax provides an ability to switch between the different ORMs or NoSql storages without any pain: you just need to update one configuration line in application’s bootstrapper and (maybe) update mappings for your entities. Even if you are not planning to switch ORMs/storages in future, such an agnostic architecture makes your code cleaner.
 
 **Abstraction over IoC**
 
-IoC containers also have their abstraction in Antler framework. After installing your favorite container in application’s bootstrapper there is no dependency on it in your code.
+IoC containers also have their level of abstraction in Antler framework. After installing your favourite container in application’s bootstrapper, there is no dependency on it in your code.
 
 **Testability**
 
-As said before, goal of Antler framework is to provide the ability to switch between ORMs, IoCs and databases very easily. That is very useful when writing integration tests for your functionality, because you could configure your testing environment trivially.
+As said before, goal of Antler framework is to provide an ability to switch between ORMs, IoCs and databases very easily. That is very useful when writing integration tests for your functionality, because you can configure your testing environment trivially.
