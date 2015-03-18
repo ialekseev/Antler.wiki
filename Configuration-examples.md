@@ -42,3 +42,10 @@ var configurator = new AntlerConfigurator();
 
 configurator.UseWindsorContainer().UseStorage(Linq2DbStorage.Use("Data Source=.\\SQLEXPRESS;Initial Catalog=Antler;Integrated Security=True"));
 </pre>
+
+**MongoDb + StructureMap container**
+<pre>
+var configurator = new AntlerConfigurator();                
+
+configurator.UseStructureMapContainer().UseStorage(MongoDbStorage.Use("mongodb://localhost:27017", "Antler"));
+</pre>
